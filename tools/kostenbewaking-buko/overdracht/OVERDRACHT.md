@@ -30,7 +30,6 @@ Alleen de kostenbewaking gaat mee. De andere onderdelen van de repository Projec
 | Wat | Locatie |
 |---|---|
 | Dashboard (live) | https://claude.ai/artifact/3KdYuHxHvqrvh73cJ3Bjhk |
-| Lege testpagina | https://claude.ai/artifact/Vk1ohJVjCRdC6tavVyay3y (per ongeluk aangemaakt; mag verwijderd worden) |
 | Broncode pagina | tools/kostenbewaking-buko/index.html (één bestand, ongeveer 1.200 regels HTML, CSS en JavaScript) |
 | Korte uitleg | tools/kostenbewaking-buko/README.md |
 | Dit dossier | tools/kostenbewaking-buko/overdracht/ (Word, PDF en OVERDRACHT.md voor Claude) |
@@ -201,8 +200,7 @@ Rechten: iedereen met wie het dashboard gedeeld is kan meelezen; wie het mag geb
 4. Kostenposten toewijzen bij offertes en facturen zonder post.
 5. De aandachtspunten nalopen en de eerste export naar Excel controleren.
 6. Het dashboard delen met het team via het Share-menu.
-7. De lege testpagina verwijderen.
-8. De open punten uit 7.2 beslissen en de gewenste uitbreidingen laten bouwen.
+7. De open punten uit 7.2 beslissen en de gewenste uitbreidingen laten bouwen.
 
 ## 9. Verder in een nieuw project
 
