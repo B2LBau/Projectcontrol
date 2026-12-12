@@ -2,7 +2,7 @@
 
 _Online dashboard voor de kostenbewaking van verkeersmaatregelen van BUKO_
 
-- **Datum:** 11 december 2026
+- **Datum:** 12 december 2026
 - **Opgesteld voor:** Klaas de Groot, Projectbeheerst
 - **Dashboard:** https://claude.ai/artifact/3KdYuHxHvqrvh73cJ3Bjhk
 - **Broncode:** github.com/b2lbau/projectcontrol, branch claude/eloquent-heisenberg-xiilep, map tools/kostenbewaking-buko/
@@ -32,6 +32,7 @@ Alleen de kostenbewaking gaat mee. De andere onderdelen van de repository Projec
 | Dashboard (live) | https://claude.ai/artifact/3KdYuHxHvqrvh73cJ3Bjhk |
 | Broncode pagina | tools/kostenbewaking-buko/index.html (één bestand, ongeveer 1.200 regels HTML, CSS en JavaScript) |
 | Korte uitleg | tools/kostenbewaking-buko/README.md |
+| Projectgeheugen voor Claude | tools/kostenbewaking-buko/CLAUDE.md (wordt elke sessie gelezen; actueel houden) |
 | Dit dossier | tools/kostenbewaking-buko/overdracht/ (Word, PDF en OVERDRACHT.md voor Claude) |
 | Repository | github.com/b2lbau/projectcontrol, branch claude/eloquent-heisenberg-xiilep |
 | Gegevens | In de database van het artifact op claude.ai, niet in de repository (zie 6.3) |
@@ -206,7 +207,7 @@ Rechten: iedereen met wie het dashboard gedeeld is kan meelezen; wie het mag geb
 
 ### 9.1 Wat je meeneemt
 
-Neem alleen de map tools/kostenbewaking-buko/ mee. Daarin staan de pagina, de README en dit dossier. De rest van de repository Projectcontrol is niet nodig.
+Neem alleen de map tools/kostenbewaking-buko/ mee. Daarin staan de pagina, de README, het geheugenbestand CLAUDE.md en dit dossier. De rest van de repository Projectcontrol is niet nodig.
 
 ```
 git clone https://github.com/b2lbau/projectcontrol.git
@@ -230,7 +231,7 @@ Koppel de nieuwe repository aan de sessie of het Claude-project, en plak deze te
 
 ```
 Dit is het vervolg van de kostenbewaking van de verkeersmaatregelen van BUKO.
-Lees eerst overdracht/OVERDRACHT.md en README.md in deze repository.
+CLAUDE.md is het projectgeheugen; lees daarna overdracht/OVERDRACHT.md.
 Het dashboard staat live op https://claude.ai/artifact/3KdYuHxHvqrvh73cJ3Bjhk;
 de broncode is index.html. Lees bij wijzigingen eerst de gepubliceerde versie en
 werk dezelfde link bij (mogelijkheden: db, user met scope profile, downloads).

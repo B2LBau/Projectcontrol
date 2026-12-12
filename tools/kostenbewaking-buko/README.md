@@ -35,3 +35,5 @@ Export van het overzicht naar Excel via de knop rechtsboven.
 Het volledige overdrachtsdossier (werking, rekenregels, techniek, open punten en hoe je in een nieuw
 project verder gaat) staat in [`overdracht/`](overdracht/): als Word, PDF en als
 [`OVERDRACHT.md`](overdracht/OVERDRACHT.md) voor Claude.
+
+Voor Claude staat het projectgeheugen in [`CLAUDE.md`](CLAUDE.md).
